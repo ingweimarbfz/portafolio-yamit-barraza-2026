@@ -170,6 +170,12 @@
   .cert-item p{ font-size:14px; color:var(--text); }
   .cert-item span{ display:block; color:var(--text-dim); font-size:12.5px; margin-top:2px; }
 
+  .ref-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .ref-type{ font-family:var(--mono); color:var(--violet); font-size:11px; letter-spacing:1.5px; text-transform:uppercase; }
+  .ref-grid h3{ font-size:17px; margin:8px 0 4px; }
+  .ref-grid p, .ref-note{ color:var(--text-dim); font-size:14px; }
+  .ref-note{ margin-top:18px; }
+
   footer{ padding:70px 0 40px; text-align:center; }
   .contact-grid{ display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-bottom:40px; }
   .contact-card{
@@ -185,10 +191,10 @@
     .hero-grid{ flex-direction:column-reverse; text-align:center; }
     .lead{ margin-left:auto; margin-right:auto; }
     .cta-row{ justify-content:center; }
-    .about-grid, .edu-grid, .cert-grid{ grid-template-columns:1fr; }
+    .about-grid, .edu-grid, .cert-grid, .ref-grid{ grid-template-columns:1fr; }
     h1.title{ font-size:38px; }
     nav ul{ gap:16px; }
-    nav ul li:nth-child(n+5){ display:none; }
+    nav ul li:nth-child(n+4):not(:last-child){ display:none; }
   }
 
   .reveal{ opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; }
@@ -208,6 +214,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experiencia</a></li>
       <li><a href="#education">Educación</a></li>
+      <li><a href="#references">Referencias</a></li>
       <li><a href="#contact">Contacto</a></li>
     </ul>
   </div>
@@ -425,10 +432,42 @@
   </div>
 </section>
 
+<section id="references">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="tag">// 06</div>
+      <h2 class="section-title">Referencias</h2>
+    </div>
+    <div class="ref-grid reveal">
+      <div class="card">
+        <span class="ref-type">Referencia familiar</span>
+        <h3>José Vicente Barraza Lázaro</h3>
+        <p>Padre · Docente</p>
+      </div>
+      <div class="card">
+        <span class="ref-type">Referencia familiar</span>
+        <h3>Diony Flórez Balaguera</h3>
+        <p>Madre · Docente</p>
+      </div>
+      <div class="card">
+        <span class="ref-type">Referencia personal</span>
+        <h3>Jhancarlos Guzmán Quintero</h3>
+        <p>Docente</p>
+      </div>
+      <div class="card">
+        <span class="ref-type">Referencia personal</span>
+        <h3>Rafael Arteaga Rojas</h3>
+        <p>Independiente</p>
+      </div>
+    </div>
+    <p class="ref-note reveal">Datos de contacto disponibles a solicitud.</p>
+  </div>
+</section>
+
 <footer id="contact">
   <div class="wrap">
     <div class="section-head reveal" style="text-align:center;">
-      <div class="tag">// 06</div>
+      <div class="tag">// 07</div>
       <h2 class="section-title">Hablemos</h2>
     </div>
     <div class="contact-grid reveal">
